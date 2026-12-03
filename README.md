@@ -12,13 +12,13 @@ I'm a DevOps and cloud engineer working mostly on **AWS** and **GCP**. I build i
 
 - **Infrastructure as code:** modular Terraform for networks, EKS and GKE clusters, IAM, registries and secrets, with separate dev, staging and production environments
 - **GitOps delivery:** GitHub Actions tests, builds and pushes images; Argo CD keeps every environment in sync with Git
-- **Kubernetes in production:** Helm and Kustomize, autoscaling, disruption budgets, RBAC and network policies
-- **Security by default:** OIDC instead of long-lived cloud keys, least-privilege IAM, secrets kept out of the repo
+- **Kubernetes in production:** EKS, GKE and lightweight K3s clusters, Helm and Kustomize, autoscaling, disruption budgets, RBAC and network policies
+- **Security & compliance:** SOC 2 controls built into the platform, OIDC instead of long-lived cloud keys, least-privilege IAM, secrets kept out of the repo
 - **Observability:** Prometheus, Grafana and Loki, plus CloudWatch alarms and budget alerts
 
 ## Tech stack
 
-<img src="assets/stack.svg" width="100%" alt="Cloud: AWS, Google Cloud. Containers: Docker, Kubernetes, Helm. CI/CD and GitOps: GitHub Actions, Argo CD, Git. Infrastructure as code: Terraform, Ansible. Observability: Prometheus, Grafana. Languages: Go, Python, TypeScript, Next.js, Bash. Systems: Linux, Nginx."/>
+<img src="assets/stack.svg" width="100%" alt="Cloud: AWS, Google Cloud. Containers: Docker, Kubernetes, K3s, Helm. CI/CD and GitOps: GitHub Actions, Argo CD, Git. Infrastructure as code: Terraform, Ansible. Observability: Prometheus, Grafana. Security and compliance: SOC 2. Languages: Go, Python, TypeScript, Next.js, Bash. Systems: Linux, Nginx."/>
 
 ## How I ship
 
