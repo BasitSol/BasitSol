@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Muhammad Basit, DevOps and Cloud Engineer">
+  <title>Muhammad Basit · DevOps &amp; Cloud Engineer</title>
+  <style>
+    .l { animation: in .35s ease-out both; }
+    .l1 { animation-delay: 0.3s; } .l2 { animation-delay: 0.9s; } .l3 { animation-delay: 1.15s; } .l4 { animation-delay: 1.35s; } .l5 { animation-delay: 1.55s; } .l6 { animation-delay: 2.2s; } .l7 { animation-delay: 2.8s; }
+    .cur { animation: blink 1s steps(1) 3.1s infinite both; }
+    .glow { animation: pulse 6s ease-in-out infinite; }
+    @keyframes in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: .55; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <radialGradient id="g1" cx="0.12" cy="0.05" r="0.7"><stop offset="0" stop-color="#1d4ed8" stop-opacity=".35"/><stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.85" cy="1" r="0.6"><stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+    <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity=".06"/></pattern>
+    <clipPath id="clip"><rect width="1000" height="320" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="320" fill="#0d1117"/>
+    <rect width="1000" height="320" fill="url(#dots)"/>
+    <rect class="glow" width="1000" height="320" fill="url(#g1)"/>
+    <rect class="glow" width="1000" height="320" fill="url(#g2)"/>
+  </g>
+  <rect x=".5" y=".5" width="999" height="319" rx="16" fill="none" stroke="#30363d"/>
+
+  <text x="52" y="78" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#38bdf8">~/basitsol <tspan fill="#8b949e">$ whoami</tspan></text>
+  <text x="50" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">Muhammad Basit</text>
+  <text x="52" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="url(#tg)">DevOps &amp; Cloud Engineer</text>
+  <g transform="translate(52,214)"><rect width="47.8" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="23.9" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">AWS</text></g><g transform="translate(107.78999999999999,214)"><rect width="47.8" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="23.9" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">GCP</text></g><g transform="translate(163.57999999999998,214)"><rect width="103.3" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="51.6" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">Kubernetes</text></g><g transform="translate(274.88,214)"><rect width="95.4" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="47.7" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">Terraform</text></g><g transform="translate(378.25,214)"><rect width="79.5" height="28" rx="14" fill="#161b22" stroke="#30363d"/><text x="39.8" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#e6edf3">Argo CD</text></g>
+  <g transform="translate(52,266)" fill="#8b949e">
+    <path d="M6 0a6 6 0 0 0-6 6c0 4.5 6 11 6 11s6-6.5 6-11a6 6 0 0 0-6-6zm0 8.2A2.2 2.2 0 1 1 6 3.8a2.2 2.2 0 0 1 0 4.4z"/>
+    <text x="20" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Lahore, Pakistan</text>
+  </g>
+
+  <g>
+    <rect x="556" y="36" width="404" height="248" rx="12" fill="#0f141b" fill-opacity=".92" stroke="#30363d"/>
+    <path d="M556 48a12 12 0 0 1 12-12h380a12 12 0 0 1 12 12v22h-404z" fill="#161b22"/>
+    <line x1="556" y1="70" x2="960" y2="70" stroke="#30363d"/>
+    <circle cx="576" cy="53" r="5.5" fill="#ff5f57"/><circle cx="594" cy="53" r="5.5" fill="#febc2e"/><circle cx="612" cy="53" r="5.5" fill="#28c840"/>
+    <text x="758" y="57.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#6e7681">basit@platform: ~/infra</text>
+    <g class="l l1"><text y="102" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#3fb950">❯</tspan><tspan dx="8" fill="#e6edf3">argocd app list</tspan></text></g>
+    <g class="l l2"><text y="128" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#6e7681">NAME</tspan><tspan x="728" fill="#6e7681">SYNC</tspan><tspan x="806" fill="#6e7681">HEALTH</tspan></text></g>
+    <g class="l l3"><text y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#e6edf3">rental-dev</tspan><tspan x="728" fill="#3fb950">Synced</tspan><tspan x="806" fill="#3fb950">Healthy</tspan></text></g>
+    <g class="l l4"><text y="172" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#e6edf3">rental-staging</tspan><tspan x="728" fill="#3fb950">Synced</tspan><tspan x="806" fill="#3fb950">Healthy</tspan></text></g>
+    <g class="l l5"><text y="194" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#e6edf3">rental-prod</tspan><tspan x="728" fill="#3fb950">Synced</tspan><tspan x="806" fill="#3fb950">Healthy</tspan></text></g>
+    <g class="l l6"><text y="226" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#3fb950">❯</tspan><tspan dx="8" fill="#e6edf3">terraform plan</tspan></text></g>
+    <g class="l l7"><text y="250" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5"><tspan x="578" fill="#38bdf8">No changes. Infrastructure matches config.</tspan></text></g>
+    <g class="l l7"><text x="578" y="272" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#3fb950">❯</text></g>
+    <rect class="cur" x="594" y="261" width="8" height="15" fill="#e6edf3"/>
+  </g>
+</svg>

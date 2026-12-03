@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Delivery pipeline: commit, GitHub Actions, registry, Argo CD, Kubernetes, observability, on Terraform-provisioned infrastructure">
+  <title>How I ship</title>
+  <style>.flow { animation: flow 1s linear infinite; } @keyframes flow { to { stroke-dashoffset: -14; } } @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }</style>
+  <rect x=".5" y=".5" width="999" height="299" rx="16" fill="#0d1117" stroke="#30363d"/>
+  <line x1="418.66666666666663" y1="206" x2="418.66666666666663" y2="166" stroke="#a78bfa" stroke-opacity=".7" stroke-dasharray="2 4"/><circle cx="418.66666666666663" cy="166" r="3" fill="#a78bfa"/><line x1="581.3333333333334" y1="206" x2="581.3333333333334" y2="166" stroke="#a78bfa" stroke-opacity=".7" stroke-dasharray="2 4"/><circle cx="581.3333333333334" cy="166" r="3" fill="#a78bfa"/><line x1="744" y1="206" x2="744" y2="166" stroke="#a78bfa" stroke-opacity=".7" stroke-dasharray="2 4"/><circle cx="744" cy="166" r="3" fill="#a78bfa"/>
+  <g>
+    <rect x="26" y="30" width="134.66666666666666" height="136" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="42" y="30" width="102.66666666666666" height="3" rx="1.5" fill="#8b949e"/>
+    <text x="42" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">01</text>
+    <text x="42" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3">Commit</text>
+    <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e"><tspan x="42" y="122">Pull request,</tspan><tspan x="42" y="142">review, merge</tspan></text>
+  </g>
+  <g>
+    <rect x="188.66666666666666" y="30" width="134.66666666666666" height="136" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="204.66666666666666" y="30" width="102.66666666666666" height="3" rx="1.5" fill="#38bdf8"/>
+    <text x="204.66666666666666" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#38bdf8">02</text>
+    <text x="204.66666666666666" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3">GitHub Actions</text>
+    <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e"><tspan x="204.66666666666666" y="122">Test · build</tspan><tspan x="204.66666666666666" y="142">scan · push</tspan></text>
+  </g>
+  <g>
+    <rect x="351.3333333333333" y="30" width="134.66666666666666" height="136" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="367.3333333333333" y="30" width="102.66666666666666" height="3" rx="1.5" fill="#f0883e"/>
+    <text x="367.3333333333333" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f0883e">03</text>
+    <text x="367.3333333333333" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3">Registry</text>
+    <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e"><tspan x="367.3333333333333" y="122">ECR · Artifact</tspan><tspan x="367.3333333333333" y="142">Registry</tspan></text>
+  </g>
+  <g>
+    <rect x="514" y="30" width="134.66666666666666" height="136" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="530" y="30" width="102.66666666666666" height="3" rx="1.5" fill="#ef7b4d"/>
+    <text x="530" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#ef7b4d">04</text>
+    <text x="530" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3">Argo CD</text>
+    <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e"><tspan x="530" y="122">Syncs clusters</tspan><tspan x="530" y="142">from Git</tspan></text>
+  </g>
+  <g>
+    <rect x="676.6666666666666" y="30" width="134.66666666666666" height="136" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="692.6666666666666" y="30" width="102.66666666666666" height="3" rx="1.5" fill="#4f8ff7"/>
+    <text x="692.6666666666666" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#4f8ff7">05</text>
+    <text x="692.6666666666666" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3">Kubernetes</text>
+    <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e"><tspan x="692.6666666666666" y="122">EKS · GKE</tspan><tspan x="692.6666666666666" y="142">Helm · Kustomize</tspan></text>
+  </g>
+  <g>
+    <rect x="839.3333333333333" y="30" width="134.66666666666666" height="136" rx="12" fill="#161b22" stroke="#30363d"/>
+    <rect x="855.3333333333333" y="30" width="102.66666666666666" height="3" rx="1.5" fill="#3fb950"/>
+    <text x="855.3333333333333" y="64" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#3fb950">06</text>
+    <text x="855.3333333333333" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#e6edf3">Observe</text>
+    <text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e"><tspan x="855.3333333333333" y="122">Prometheus</tspan><tspan x="855.3333333333333" y="142">Grafana · Loki</tspan></text>
+  </g>
+  <line class="flow" x1="163.66666666666666" y1="98" x2="181.66666666666666" y2="98" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 4"/><path d="M180.66666666666666 94l5 4-5 4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line class="flow" x1="326.3333333333333" y1="98" x2="344.3333333333333" y2="98" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 4"/><path d="M343.3333333333333 94l5 4-5 4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line class="flow" x1="489" y1="98" x2="507" y2="98" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 4"/><path d="M506 94l5 4-5 4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line class="flow" x1="651.6666666666666" y1="98" x2="669.6666666666666" y2="98" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 4"/><path d="M668.6666666666666 94l5 4-5 4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line class="flow" x1="814.3333333333333" y1="98" x2="832.3333333333333" y2="98" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 4"/><path d="M831.3333333333333 94l5 4-5 4" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="26" y="206" width="948" height="66" rx="12" fill="#a78bfa" fill-opacity=".07" stroke="#a78bfa" stroke-opacity=".55" stroke-dasharray="5 5"/>
+  <text x="46" y="235" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#a78bfa">TERRAFORM</text>
+  <text x="46" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8b949e">provisions the foundation</text>
+  <text x="246" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3">VPCs &amp; subnets  ·  EKS / GKE clusters  ·  IAM &amp; OIDC  ·  registries  ·  secrets  ·  load balancers &amp; DNS</text>
+</svg>

@@ -1,83 +1,38 @@
-<!-- Center your banner -->
-<div align="center" style="position:relative;">
-  <img src="https://media2.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif" width="960px" height="300px"/>
-  
-  <!-- Floating Text Overlay -->
-  <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); color:white;">
-    <h1 style="color: #00FF00; font-family: monospace; text-shadow: 0 0 5px #00FF00, 0 0 10px #00FF00, 0 0 20px #00FF00;">AI, Cloud & DevOps </h1>
-  </div>
-</div>
+<img src="assets/header.svg" width="100%" alt="Muhammad Basit · DevOps & Cloud Engineer · AWS · GCP · Kubernetes · Terraform · Argo CD"/>
 
----
+<p align="center">
+  <a href="https://www.linkedin.com/in/muhammad-b-1708a3307"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mbasitkhan10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/BasitSol?tab=repositories"><img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+</p>
 
-## 🚀 About Me:
+## About
 
-I'm **Muhammad Basit**, a **Cloud & DevOps** Engineer passionate about building scalable, resilient infrastructure and automating everything from deployment to monitoring. I thrive on turning complex cloud architectures into clean, efficient systems.
+I'm a DevOps and cloud engineer working mostly on **AWS** and **GCP**. I build infrastructure with Terraform, run workloads on Kubernetes, and deliver through GitHub Actions and Argo CD, so changes reach production through Git rather than by hand.
 
-🔧 **Currently working on:** Multi-cloud CI/CD pipelines, Kubernetes cluster management, and infrastructure-as-code automation  
-📚 **Advancing:** Advanced Kubernetes (Helm, Operators, Service Mesh), Azure DevOps & AKS, and monitoring stacks (Prometheus, Grafana, Datadog)  
-⚡ **Fun fact:** I once explored a forest at 2 a.m. with just a torch and a stick — debugging production issues feels similar 🌲
+- **Infrastructure as code:** modular Terraform for networks, EKS and GKE clusters, IAM, registries and secrets, with separate dev, staging and production environments
+- **GitOps delivery:** GitHub Actions tests, builds and pushes images; Argo CD keeps every environment in sync with Git
+- **Kubernetes in production:** Helm and Kustomize, autoscaling, disruption budgets, RBAC and network policies
+- **Security by default:** OIDC instead of long-lived cloud keys, least-privilege IAM, secrets kept out of the repo
+- **Observability:** Prometheus, Grafana and Loki, plus CloudWatch alarms and budget alerts
 
----
+## Tech stack
 
+<img src="assets/stack.svg" width="100%" alt="Cloud: AWS, Google Cloud. Containers: Docker, Kubernetes, Helm. CI/CD and GitOps: GitHub Actions, Argo CD, Git. Infrastructure as code: Terraform, Ansible. Observability: Prometheus, Grafana. Languages: Go, Python, TypeScript, Next.js, Bash. Systems: Linux, Nginx."/>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white) 
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=BasitSol&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=BasitSol&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BasitSol&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## How I ship
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="assets/pipeline.svg" width="100%" alt="Commit, then GitHub Actions, then the container registry, then Argo CD, then Kubernetes on EKS or GKE, then observability with Prometheus, Grafana and Loki, all on infrastructure provisioned by Terraform."/>
 
----
-[![](https://visitcount.itsvg.in/api?id=BasitSol&icon=0&color=0)](https://visitcount.itsvg.in)
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+  <a href="https://github.com/BasitSol/Rental-App-EKS-Infrastructure"><img src="assets/projects/eks-platform.svg" width="49%" alt="Rental-App-EKS-Infrastructure"/></a>
+  <a href="https://github.com/BasitSol/RentalApp-ECS-Infrastructure"><img src="assets/projects/ecs-platform.svg" width="49%" alt="RentalApp-ECS-Infrastructure"/></a>
+  <a href="https://github.com/BasitSol/DevOps-Final-Project"><img src="assets/projects/ml-delivery.svg" width="49%" alt="DevOps-Final-Project"/></a>
+  <a href="https://github.com/BasitSol/Shell-Scripting-for-Devops"><img src="assets/projects/shell-automation.svg" width="49%" alt="Shell-Scripting-for-Devops"/></a>
+</p>
 
+## GitHub activity
 
-
-
-
-### 🔧 Tools & Platforms  
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)  
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
-![DockerHub](https://img.shields.io/badge/DockerHub-2496ED?style=for-the-badge&logo=docker&logoColor=white)  
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)  
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)  
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-
-## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-b-1708a3307?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BasitSol)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbasitkhan10@gmail.com)
-
-
-
-<!--
-**BasitSol/BasitSol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/BasitSol?tab=repositories"><img src="https://streak-stats.demolab.com/?user=BasitSol&background=0D1117&border=30363D&stroke=30363D&ring=38BDF8&fire=F0883E&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=38BDF8&sideLabels=E6EDF3&dates=8B949E&border_radius=16&card_width=1000&card_height=210&date_format=M%20j%5B%2C%20Y%5D" width="100%" alt="GitHub contribution streak for BasitSol"/></a>
